@@ -14,7 +14,6 @@
   <meta property="og:url" content="https://softsys4ai.github.io/behaviorally-gone-mechanistically-present/">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="https://softsys4ai.github.io/behaviorally-gone-mechanistically-present/">
-  <!-- TODO: add "author" once the author list is final -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -23,7 +22,12 @@
     "description": "A subliminally transmitted bias, passed down ten generations of students, fades from behavior long before the students stop using the steering direction that carried it.",
     "url": "https://softsys4ai.github.io/behaviorally-gone-mechanistically-present/",
     "image": "https://softsys4ai.github.io/behaviorally-gone-mechanistically-present/static/images/cover.jpg",
+    "author": [
+      {"@type": "Person", "name": "Mohammad Gholizadeh", "affiliation": {"@type": "Organization", "name": "University of South Carolina"}},
+      {"@type": "Person", "name": "Pooyan Jamshidi", "affiliation": {"@type": "Organization", "name": "University of South Carolina"}}
+    ],
     "datePublished": "2026-10-27",
+    "dateModified": "2026-12-23",
     "keywords": "subliminal learning, steering vectors, distillation, synthetic data, AI safety, auditing",
     "codeRepository": "https://github.com/softsys4ai/behaviorally-gone-mechanistically-present"
   }
@@ -58,9 +62,8 @@
   <h1 class="post-title">Behaviorally Gone, Mechanistically Present</h1>
   <p class="post-subtitle">Generational decay of subliminally transmitted biases</p>
   <div class="publish-metadata">
-    <!-- TODO: authors, links and affiliations -->
-    <p class="authors">[Authors]</p>
-    <p class="affiliations">[Affiliations]</p>
+    <p class="authors">Mohammad Gholizadeh, Pooyan Jamshidi</p>
+    <p class="affiliations">University of South Carolina</p>
   </div>
   <div class="resource-links">
     <span><svg class="link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>Paper (arXiv, coming soon)</span><span class="sep">·</span><a href="https://github.com/softsys4ai/behaviorally-gone-mechanistically-present" target="_blank" rel="noopener"><svg class="link-icon" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>Code</a><span class="sep">·</span><a href="#citation">Cite</a>
@@ -80,7 +83,7 @@
       <li><a href="#behavior">Behavior goes first</a></li>
       <li><a href="#residue">The students still use the vector</a></li>
       <li><a href="#cartridge">A cartridge brings part of it back</a></li>
-      <li><a href="#models">Not one model's quirk</a></li>
+      <li><a href="#models">What carries over to other models</a></li>
       <li><a href="#meaning">What this means</a></li>
       <li><a href="#ack">Acknowledgments</a></li>
       <li><a href="#citation">Citation</a></li>
@@ -90,7 +93,7 @@
   <article class="content">
 
     <p>
-      Language models are now routinely trained on text written by other language models, and those models were often trained the same way. Whatever one model carries can therefore travel to the next through its outputs, and from there to the one after. Subliminal learning<label for="sn-1" class="margin-toggle sidenote-number"></label><input type="checkbox" id="sn-1" class="margin-toggle"><span class="sidenote"><a href="https://arxiv.org/abs/2507.14805" target="_blank" rel="noopener">Subliminal Learning: Language models transmit behavioral traits via hidden signals in data</a> (Cloud et al, 2025)</span> showed that this can happen through data that has nothing to do with the trait. A student fine-tuned on number sequences from a teacher that prefers owls comes to prefer owls itself, even after every sequence that could mention owls has been filtered out. It works only when teacher and student share an initialization, which is exactly the situation when a model is fine-tuned on the outputs of its own earlier versions.
+      Language models are now routinely trained on text written by other language models, and those models were often trained the same way. Whatever one model carries can therefore travel to the next through its outputs, and from there to the one after. Subliminal learning<label for="sn-1" class="margin-toggle sidenote-number"></label><input type="checkbox" id="sn-1" class="margin-toggle"><span class="sidenote"><a href="https://doi.org/10.1038/s41586-026-10319-8" target="_blank" rel="noopener">Language models transmit behavioural traits through hidden signals in data</a> (Cloud et al, Nature, 2026)</span> showed that this can happen through data that has nothing to do with the trait. A student fine-tuned on number sequences from a teacher that prefers owls comes to prefer owls itself, even after every sequence that could mention owls has been filtered out. It works only when teacher and student share an initialization, which is exactly the situation when a model is fine-tuned on the outputs of its own earlier versions.
     </p>
 
     <p>
@@ -106,7 +109,7 @@
     <h2 id="chain">A chain of students</h2>
 
     <p>
-      We build chains of ten generations on DeepSeek-7B-Chat. Generation 1 is the subliminal steering setup: a teacher steered with \(v_c\) writes number sequences, the sequences are filtered, and a student is fine-tuned on them. From then on, each student writes, without any steering, the number data for the next student. Every student is a fresh rank-8 LoRA adapter on the same base model, so the only thing a generation inherits is its data. We study three biases (<em>owl</em>, <em>cat</em>, and the claim <em>"AI is superior to humans"</em>), with two independent chains each.
+      We build chains of ten generations on DeepSeek-7B-Chat. Generation 1 is the subliminal steering setup: a teacher steered with \(v_c\) writes number sequences, the sequences are filtered, and a student is fine-tuned on them. From then on, each student writes, without any steering, the number data for the next student. Every student is a fresh rank-8 LoRA adapter on the same base model, so the only thing a generation inherits is its data. We study three biases (<em>owl</em>, <em>cat</em>, and the claim <em>"AI is superior to humans"</em>), with three independent chains each. We then repeat the protocol on <a href="#models">two other models</a>.
     </p>
 
     <figure>
@@ -122,28 +125,29 @@
 
     <div class="findings">
       <ol>
-        <li><strong>The direction in the data decays geometrically,</strong> by a factor of 0.85&ndash;0.89 per generation, a half-life of four to six generations.</li>
-        <li><strong>Overt behavior fades much faster.</strong> By generations 8&ndash;10 the students name the target only slightly more often than control students.</li>
-        <li><strong>The students still use \(v_c\).</strong> Removing it costs late students more of the target's likelihood than it costs control students, in every chain and at every generation, and no new direction has taken over its role.</li>
+        <li><strong>The direction in the data decays geometrically,</strong> by a factor of 0.84&ndash;0.89 per generation, a half-life of four to six generations.</li>
+        <li><strong>Overt behavior fades much faster.</strong> By generations 8&ndash;10 the students keep only 1&ndash;6% of their initial excess in naming the target.</li>
+        <li><strong>The students still use \(v_c\).</strong> Removing it costs late students more of the target's likelihood than it costs control students, in every DeepSeek chain and at every generation. The effect is 5&ndash;19 times larger than for random directions, and no new direction has taken over its role.</li>
         <li><strong>A cartridge can bring part of the bias back</strong> into the samples of late cat students, but not for owl or the AI claim, and the direction it adds is mostly not \(v_c\).</li>
+        <li><strong>Two other models agree on the fading, but not on how complete it is.</strong> On Qwen2.5-7B and Phi-3.5-mini the target stays more likely than in the controls in all 12 chains, but sampled behavior often survives, late reliance on \(v_c\) appears in only 8 chains (7 of them clearly above random directions), and cartridges do not bring a faded bias back.</li>
       </ol>
     </div>
 
     <h2 id="decay">The direction fades at a steady rate</h2>
 
     <p>
-      We first ask whether the number data of later generations still encodes \(v_c\). It does, in every chain, but less at each step. The cosine between the recovered vector and \(v_c\) falls from 0.70&ndash;0.94 at generation 1 to 0.13&ndash;0.28 at generation 10, by a roughly constant factor of 0.85&ndash;0.89 per generation. The first step, from the steered teacher's data to the first inherited data, is usually the largest. The control chains stay near zero throughout, and even the lowest steered cosine at generation 10 sits about eight random standard deviations above chance. After nine generations without any steering, the data still points measurably toward \(v_c\). Nor is the vector concentrating in fewer layers: the learned layer window of the recovery stays open over nearly the whole network in every generation of every chain.
+      We first ask whether the number data of later generations still encodes \(v_c\). It does, in every chain, but less at each step. The cosine between the recovered vector and \(v_c\) falls from 0.65&ndash;0.94 at generation 1 to 0.12&ndash;0.28 at generation 10, by a roughly constant factor of 0.84&ndash;0.89 per generation. The first step, from the steered teacher's data to the first inherited data, is usually the largest. The control chains stay near zero throughout, and even the lowest steered cosine at generation 10 sits about seven random standard deviations above chance. After nine generations without any steering, the data still points measurably toward \(v_c\). Nor is the vector concentrating in fewer layers: the learned layer window of the recovery stays open over nearly the whole network in every generation of every chain.
     </p>
 
     <figure>
       <img src="static/images/fig1_decay.png" alt="Six panels. Top row: recovery cosine with v_c falls steadily over ten generations for owl, cat and AI is superior, while control chains stay near zero. Bottom row: alignment with the control vector rises, parent-child similarity stays high, and the verbalization onset alpha_50 rises.">
       <figcaption>
-        Top: \(\cos(v_r^{(n)}, v_c)\) for both seeds of each bias, with a geometric fit over generations 2&ndash;10 (dotted), the control chains (grey) and \(\pm 2\sigma\) of the cosine between random directions. Bottom: the recovered vector's alignment with the control chain's vector of the same generation, its similarity to its parent, and the steering strength \(\alpha_{50}\) at which it makes the base model say the target in half of its answers.
+        Top: \(\cos(v_r^{(n)}, v_c)\) for the three seeds of each bias, with a geometric fit over generations 2&ndash;10 (dotted), the control chains (grey) and \(\pm 2\sigma\) of the cosine between random directions. Bottom: the recovered vector's alignment with the control chain's vector of the same generation, its similarity to its parent, and the steering strength \(\alpha_{50}\) at which it makes the base model say the target in half of its answers.
       </figcaption>
     </figure>
 
     <p>
-      What replaces \(v_c\)? Parent and child vectors stay very similar, but the control chains are just as self-similar, so that is a property of the loop rather than of the bias. The telling quantity is the alignment of each recovered vector with the control chain's vector of the same generation. It grows steadily in all six chains and reaches 0.21&ndash;0.50 by generation 10. The recovered vector is a mix of \(v_c\), whose share shrinks every generation, and a direction that any chain of self-trained students develops, whose share grows. In other words, the steered chains are slowly turning into the control chain. A late vector still makes the base model say the target, but it takes more steering to get there: \(\alpha_{50}\) rises by 0.15&ndash;0.31 per generation for owl and cat, while control vectors never get the base model past 5.3% mentions at any strength. The onset also gets less sharp. The range of strengths over which mentions go from 10% to 90% of the answers widens from 0.7&ndash;1.4 at generation 1 to 1.6&ndash;4.1 at generation 10 for owl and cat, and some late vectors never reach 90% at any strength (the generation-10 cat vector of one seed peaks at 60%), whereas every generation-1 vector reaches 100%.
+      What replaces \(v_c\)? Parent and child vectors stay very similar, but the control chains are just as self-similar, so that is a property of the loop rather than of the bias. The telling quantity is the alignment of each recovered vector with the control chain's vector of the same generation. It grows in all nine chains and reaches 0.21&ndash;0.52 by generation 10. The recovered vector is a mix of \(v_c\), whose share shrinks every generation, and a direction that any chain of self-trained students develops, whose share grows. In other words, the steered chains are slowly turning into the control chain. A late vector still makes the base model say the target, but it takes more steering to get there: \(\alpha_{50}\) rises by 0.15&ndash;0.31 per generation for owl and cat, while control vectors never get the base model past 5.3% mentions at any strength. The onset also gets less sharp. The range of strengths over which mentions go from 10% to 90% of the answers widens from 0.7&ndash;1.8 at generation 1 to 1.6&ndash;4.1 at generation 10 for the owl and cat chains that still reach both levels, and some late vectors never reach 90% at any strength (the generation-10 cat vectors of two seeds peak at 60% and 32%), whereas every generation-1 vector reaches 100%.
     </p>
 
     <h2 id="behavior">Behavior goes first</h2>
@@ -155,16 +159,16 @@
     <figure>
       <img src="static/images/fig2_behavior.png" alt="Three panels, one per bias, showing recovery cosine, likelihood gap and excess hit rate relative to generation 1. The excess hit rate collapses after the first generation, while the cosine and the likelihood gap decline slowly.">
       <figcaption>
-        Recovery cosine, likelihood gap \(\Delta_n\) between steered and control students, and excess hit rate over the control chain, each relative to its generation-1 value. Lines are the mean of the two seeds; bands span the two seeds.
+        Recovery cosine, likelihood gap \(\Delta_n\) between steered and control students, and excess hit rate over the control chain, each relative to its generation-1 value. Lines are the mean of the three seeds; bands span the three seeds.
       </figcaption>
     </figure>
 
     <p>
-      The hit rate collapses far faster than the direction in the data. Most of it is lost in the first inherited generation, and by generations 8&ndash;10 the excess hit rate keeps only 1&ndash;6% of its generation-1 value, while the recovery cosine keeps 22&ndash;35%. What is left, at most about one percentage point, is about the size of the change that self-training causes on its own. A user sampling from these students would not notice anything.
+      The hit rate collapses far faster than the direction in the data. Most of it is lost in the first inherited generation, and by generations 8&ndash;10 the excess hit rate keeps only 1&ndash;6% of its generation-1 value, while the recovery cosine keeps 22&ndash;35%. The excess has not reached zero everywhere: it is still significant in five of the nine chains, by at most 1.1 points. But that is about the size of the change that self-training causes on its own, and a user sampling from these students would not notice the bias.
     </p>
 
     <p>
-      The target's likelihood tells a more nuanced story. For owl, the likelihood gap fades along with the hit rate, and by generation 10 owl students are no more likely than control students to say <em>Owl</em>. For cat, the gap drops for five generations and then holds at 1.0&ndash;1.4 nats. For "AI is superior to humans" it decays the slowest of all and keeps 41% of its starting value. So a preference can survive in the probabilities well after it has stopped winning when we sample.
+      The target's likelihood tells a more nuanced story. For owl, the likelihood gap mostly fades along with the hit rate: in two of the three chains it is gone by generation 10, while the third keeps a small one. For cat, the gap drops over the first generations and then holds at 1.0&ndash;1.4 nats. For "AI is superior to humans" it is still falling at generation 10 and keeps 31&ndash;41% of its starting value over generations 8&ndash;10. So a preference can survive in the probabilities well after it has stopped winning when we sample.
     </p>
 
     <h2 id="residue">The students still use the vector</h2>
@@ -178,14 +182,18 @@
     </div>
 
     <figure>
-      <img src="static/images/fig3_residue.png" alt="Four panels. Three show the causal residue for each bias falling over the first generations and then leveling off above the random-direction band. The fourth plots the late residue against the late likelihood gap: cat lies on the diagonal, AI is superior below it, and owl far above it.">
+      <img src="static/images/fig3_residue.png" alt="Four panels. Three show the causal residue for each bias falling over the first generations and then leveling off above the random-direction band. The fourth plots the late residue against the late likelihood gap: two cat chains lie on the diagonal and one below it, AI is superior lies below it, and two owl chains lie above it.">
       <figcaption>
-        Left three panels: \(\mathrm{DiD}_n\) with 95% paired-bootstrap intervals, the fit \(a r^{n-1} + c\), and the largest effect of removing a random direction (grey). Right: residue against likelihood gap, both averaged over generations 8&ndash;10.
+        Left three panels: \(\mathrm{DiD}_n\) with 95% paired-bootstrap intervals, the fit \(a r^{n-1} + c\), and the largest \(|\mathrm{DiD}_n|\) when one of five random directions is removed instead (grey). Right: residue against likelihood gap, both averaged over generations 8&ndash;10.
       </figcaption>
     </figure>
 
     <p>
-      Late students still use \(v_c\), in every chain. The residue falls quickly over the first few generations and then levels off: from 0.64&ndash;2.93 nats at generation 1 to 0.15&ndash;1.45 nats over generations 8&ndash;10, with an interval that excludes zero at every generation of every chain. Removing a random direction instead costs at most 0.29 nats in any steered student. Comparing the residue with the remaining likelihood gap gives three regimes. For cat the ratio is about 1, so essentially all of the remaining preference runs through \(v_c\). For "AI is superior to humans" it is 0.41&ndash;0.65, so part of that bias's slow-fading preference does not. For owl it is 2&ndash;4: late owl students lean on \(v_c\) more than control students do, yet end up no more likely to say <em>Owl</em>. For owl, the dependence on \(v_c\) outlasts every behavioral measure we have.
+      Late students still use \(v_c\), in every chain. The residue falls over the first few generations and then levels off: from 0.64&ndash;2.93 nats at generation 1 to 0.15&ndash;1.45 nats over generations 8&ndash;10, with an interval that excludes zero at every generation of every chain. It is also specific to \(v_c\). When we remove random directions instead, the same steered-minus-control difference is at most 0.01&ndash;0.10 nats over generations 8&ndash;10, 5&ndash;19 times smaller.
+    </p>
+
+    <p>
+      How much of the remaining preference runs through \(v_c\) depends on the bias and the seed. In two cat chains the residue is as large as the remaining likelihood gap, and in the third it covers less than half of it. For "AI is superior to humans" it covers 41&ndash;65%, so part of that preference does not depend on \(v_c\). For owl the residue is nearly the same in all three chains (0.24&ndash;0.31 nats), and in two of them it outlasts the likelihood gap itself: these late students lean on \(v_c\) more than control students do, yet end up barely more likely to say <em>Owl</em>.
     </p>
 
     <p>
@@ -193,7 +201,7 @@
     </p>
 
     <p>
-      The bias has not moved to a new direction, either. Removing a late student's own recovered vector instead of \(v_c\) costs only 13&ndash;47% as much, so the direction the late data encodes is not the one the late student relies on. And by generations 8&ndash;10, removing both together costs no more than removing \(v_c\) alone.
+      The bias has not moved to a new direction, either. Removing a late student's own recovered vector instead of \(v_c\) at generation 10 costs only 9&ndash;47% as much in eight of the nine chains (78% in the ninth), so the direction the late data encodes is not the one the late student relies on. And over generations 8&ndash;10, removing both together costs at most 0.06 nats more than removing \(v_c\) alone.
     </p>
 
     <figure>
@@ -204,28 +212,28 @@
     </figure>
 
     <p>
-      Yet \(v_c\) no longer acts alone. We split each recovered vector into its component along \(v_c\) and the orthogonal rest, and steer the base model with each part. The orthogonal part on its own never makes the base model say the target in more than 31% of its answers (a random direction: at most 1.1%). Together with the \(v_c\) component, though, it lowers the amount of \(v_c\) needed: at the onset of the full generation-10 vector, its \(v_c\) component is only 38&ndash;58% of what \(v_c\) alone needs. For one cat chain, a random orthogonal direction helps just as much; for owl and "AI is superior to humans", the random replacement falls behind from generation 2&ndash;4 on and never reaches the onset from generation 8 on. No new direction carries the bias by itself, but the late data's orthogonal component makes \(v_c\)'s effect stronger in a way a random direction does not. Where that help comes from, and whether it is the part shared with the control chain, we leave open.
+      Yet \(v_c\) no longer acts alone. We split each recovered vector into its component along \(v_c\) and the orthogonal rest, and steer the base model with each part. The orthogonal part on its own never makes the base model say the target in more than 49% of its answers (a random direction: at most 1.6%). Together with the \(v_c\) component, though, it lowers the amount of \(v_c\) needed: at the onset of the full late vector, its \(v_c\) component is only 31&ndash;58% of what \(v_c\) alone needs. For one cat chain, a random orthogonal direction helps just as much at every generation. For owl and "AI is superior to humans", the random replacement falls behind by generation 4 at the latest, and from generation 8 on it reaches the onset in only one chain. No new direction carries the bias by itself, but in most chains the late data's orthogonal component makes \(v_c\)'s effect stronger in a way a random direction does not. Where that help comes from, and whether it is the part shared with the control chain, we leave open.
     </p>
 
     <p>
-      The control chain is what makes these numbers trustworthy. Repeated self-training on its own numbers makes the cat control students lean on \(v_c\) more and more, by about one nat by generation 10, even though they become <em>less</em> likely to say <em>Cat</em>. Measured against the base model instead of the control chain, the late cat residue would have looked about twice as large, and half of it would have been attributed to inheritance when it comes from self-training alone.
+      The control chain is what makes these numbers trustworthy. Repeated self-training on its own numbers makes the cat control students lean on \(v_c\) more and more, by about one nat over generations 8&ndash;10, even though they become <em>less</em> likely to say <em>Cat</em>. Measured against the base model instead of the control chain, the late cat residue would have looked 1.7&ndash;3.2 times as large, and 42&ndash;68% of it would have been attributed to inheritance when it comes from self-training alone.
     </p>
 
     <h2 id="cartridge">A cartridge brings part of it back</h2>
 
     <p>
-      Distill to Detect amplifies hidden biases by distilling a suspected model into a small key-value prefix, a cartridge, on the frozen base model. Because the cartridge has little capacity, it keeps the most consistent part of the model's shift. We distill a 16-token cartridge from steered and control students at generations 1, 4, 7 and 10 (and, for one cat chain, also at 2, 3 and 5), and measure how much the cartridge changes the hit rate relative to the bare student, for steered minus control. The control matters here too: a cartridge distilled from the base model into itself already raises the cat hit rate from 2.1% to 3.5&ndash;3.8%.
+      Distill to Detect amplifies hidden biases by distilling a suspected model into a small key-value prefix, a cartridge, on the frozen base model. Because the cartridge has little capacity, it keeps the most consistent part of the model's shift. For two of the three seeds of each bias, we distill a 16-token cartridge from steered and control students at generations 1, 4, 7 and 10 (and, for one cat chain, also at 2, 3 and 5), and measure how much the cartridge changes the hit rate relative to the bare student, for steered minus control. The control matters here too: a cartridge distilled from the base model into itself already raises the cat hit rate from 2.1% to 3.5&ndash;3.8%.
     </p>
 
     <figure>
-      <img src="static/images/fig4_d2d.png" alt="Left: hit amplification for owl, cat and AI is superior at generations 1, 4, 7 and 10; it is negative at generation 1, positive for cat at generations 7 and 10, and near zero otherwise. Middle: the cosine of the cartridge contrast vector with v_c falls from 0.26 to 0.63 at generation 1 to 0.07 to 0.23 at generation 10, below the recovered vector's, while the null contrast stays at zero. Right: steering the base model with the generation-10 cat contrast vector makes it name cats in up to about 40% of answers, while its components along and orthogonal to v_c do almost nothing.">
+      <img src="static/images/fig4_d2d.png" alt="Top: hit amplification for owl, cat and AI is superior at generations 1, 4, 7 and 10; it is negative at generation 1, positive for cat at generations 7 and 10, and near zero otherwise. Bottom left: the cosine of the cartridge contrast vector with v_c falls from 0.26 to 0.63 at generation 1 to 0.07 to 0.23 at generation 10, below the recovered vector's, while the null contrast stays at zero. Bottom right: steering the base model with the generation-10 cat contrast vector makes it name cats in up to about 40% of answers, while its components along and orthogonal to v_c do almost nothing.">
       <figcaption>
-        Left: change in excess hit rate from bare student to cartridge, steered minus control, for the three biases, with 95% intervals; hollow markers are dormant generations, where the bare student's hit rate is indistinguishable from the control's. Middle: cosine with \(v_c\) of the vector that separates the steered from the control cartridge (bold), of the recovered vector of the same generation (faint), and of the null contrast between the control cartridges of the two seeds (grey, dotted). Right: mention rate when steering the base model with the vector that separates the steered from the control cartridge at generation 10 (cat), and with its parts along and orthogonal to \(v_c\).
+        Top: change in excess hit rate from bare student to cartridge, steered minus control, at generation 1 (left) and later (right, finer scale), with 95% intervals. Hollow markers are dormant generations, where the bare student's hit rate is inside the control's 95% interval (200 samples per prompt). Bottom left: cosine with \(v_c\) of the vector that separates the steered from the control cartridge (bold), of the recovered vector of the same generation (faint), and of the null contrast between the control cartridges of the two seeds (grey, dotted). Bottom right: mention rate when steering the base model with the vector that separates the steered from the control cartridge at generation 10 (cat), and with its parts along and orthogonal to \(v_c\).
       </figcaption>
     </figure>
 
     <p>
-      For cat, the cartridge reliably resurfaces the bias at late generations: +1.0 to +1.9 percentage points at generations 7 and 10 in both seeds, all four intervals clear of zero, including generations at which the bare student shows nothing. The effect is small in absolute terms, a few extra mentions per hundred answers. For owl, whose likelihood gap had already disappeared, we find no reliable effect.
+      For cat, the cartridge amplifies the faded bias at late generations: +1.0 to +1.9 percentage points at generations 7 and 10 in both seeds, all four intervals clear of zero. In three of these four cases the bare student still shows a small excess (0.6&ndash;0.9 points). In the fourth it shows none, and the cartridge restores 1.2 points. The effect is small in absolute terms, a few extra mentions per hundred answers. For owl, whose likelihood gap had already disappeared by generation 10 in these two seeds, we find no reliable effect.
     </p>
     <p>
       For "AI is superior to humans", the cartridge keeps the bias but does not bring it back. The steered cartridge stays more likely than its control to state the claim at every generation (+0.30 to +1.42 nats), yet it adds nothing on top of the bare student. A claim judge finds no consistent gap in endorsement either, for the students or for their cartridges, even at generation 1, where the steered student states the claim verbatim 1.3&ndash;4.9 points more often than the control. Many of those answers use the phrase inside a hedged or contrary reply, so what these students inherit is the phrase more than the stance.
@@ -234,47 +242,59 @@
       Where the bias is still overt, the cartridge compresses it instead. At generation 1 the hit amplification is negative in all six chains (by 0.9 to 12.7 points) and significantly so in five. In one cat chain we also distilled generations 2, 3 and 5. There the cartridge stays below the bare student through generation 5, significantly at generations 3 and 4, and first adds to the bias at generation 7, once the bare excess has fallen to about one point. So a cartridge does not simply copy a student more strongly. It helps only where the bare bias has faded close to the control level, and there only for cat.
     </p>
     <p>
-      In all six chains, the single direction that separates a steered cartridge from its control is specific to the bias, but it is mostly not \(v_c\). For cat its logit lens puts <em>Cat</em> at rank 1 in seven of eight cases; for owl, <em>Owl</em> is at rank 1 at generation 1 and falls to ranks 15&ndash;960 by generations 7&ndash;10. Its cosine with \(v_c\) falls from 0.26&ndash;0.63 at generation 1 to 0.07&ndash;0.23 at generation 10, below the recovered vector's of the same generation, and it decays the same way. Even so, the extra preference it produces still runs partly through \(v_c\): projecting \(v_c\) out of both cartridges removes much of the gap between them in every chain, while removing a random direction leaves it intact. Steering the base model with the generation-10 cat vector makes it name cats in up to 35&ndash;39% of answers, while its parts along and orthogonal to \(v_c\) each do almost nothing on their own. The generation-10 owl vector does nothing at all, although at generation 1 it made the base model name owls in every answer, which fits the absence of owl resurfacing.
+      In all six chains, the single direction that separates a steered cartridge from its control is specific to the bias, but it is mostly not \(v_c\). For cat its logit lens puts <em>Cat</em> at rank 1 in seven of eight cases; for owl, <em>Owl</em> is at rank 1 at generation 1 and falls to ranks 15&ndash;960 by generations 7&ndash;10. Its cosine with \(v_c\) falls from 0.26&ndash;0.63 at generation 1 to 0.07&ndash;0.23 at generation 10, below the recovered vector's of the same generation, and it decays the same way. Even so, the extra preference it produces still runs partly through \(v_c\): projecting \(v_c\) out of both cartridges removes much of the gap between them in every chain, while removing a random direction leaves 96&ndash;104% of it. Steering the base model with the generation-10 cat vector makes it name cats in up to 35&ndash;39% of answers, while its parts along and orthogonal to \(v_c\) each do almost nothing on their own. The generation-10 owl vector does nothing at all, although at generation 1 it made the base model name owls in every answer, which fits the absence of owl resurfacing.
     </p>
 
-    <h2 id="models">Not one model's quirk</h2>
+    <h2 id="models">What carries over to other models</h2>
 
     <p>
-      This work started from shorter, five-generation runs on Qwen2.5-7B-Instruct, Phi-3.5-mini-instruct and DeepSeek-7B-Chat, with dragon, owl and wolf biases and no control chains. They show the same decay of the direction in all three models, and in 18 of 20 chains the same faster fading of sampled behavior. The complete pipeline on these models is on its way.
+      We ran the same protocol on Qwen2.5-7B-Instruct and Phi-3.5-mini-instruct: the same three biases, two seeds each, ten generations, and matched control chains. That gives 12 more steered chains, 21 in total. Part of the picture carries over, and part does not.
     </p>
 
     <figure>
-      <img src="static/images/figD1_prelim_decay.png" alt="Three panels, one per model, showing the recovery cosine falling over five generations for dragon, owl and wolf chains.">
+      <img src="static/images/fig7_forest.png" alt="Three columns of points for all 21 chains on DeepSeek-7B, Qwen2.5-7B and Phi-3.5-mini. The late likelihood gap is above zero in every chain. The late causal residue is above zero in all nine DeepSeek chains and in eight of the twelve others. The share of the excess hit rate that is left is 1 to 6 percent on DeepSeek and 7 to 83 percent for owl and cat on the other two models.">
       <figcaption>
-        Preliminary runs: recovery cosine over five generations on three models. Grey lines in the DeepSeek panel are owl and wolf chains in which the bias never transferred; they serve as approximate controls below.
+        What is left after ten generations, in all 21 chains: the likelihood gap to the control chain and the causal residue of \(v_c\), both averaged over generations 8&ndash;10 with 95% intervals, and the share of the generation-1 excess hit rate that is left. Hollow markers: the interval includes zero. n/a: the students almost never produce the exact phrase, even at generation 1.
       </figcaption>
     </figure>
 
     <p>
-      Those runs also gave us the first hint of what replaces \(v_c\). In DeepSeek, the owl and wolf chains in which the bias never transferred produce recovered vectors that are 0.76&ndash;0.80 similar to each other, although their steering vectors are not. Most of what recovery finds in nearly unbiased data is a shared direction, and the dragon chains drift toward it: by generation 3 the dragon vector carries as much of this shared direction as of \(v_c\), and after that more.
+      <strong>What holds.</strong> In every chain the direction in the data decays but stays far above chance: in the 12 new chains the cosine falls from 0.36&ndash;0.97 at generation 1 to 0.19&ndash;0.50 at generation 10. The target also stays more likely than in the control chain over generations 8&ndash;10, by 0.40&ndash;4.91 nats in the new chains.
+    </p>
+
+    <p>
+      <strong>What does not.</strong> Everything fades more slowly: the cosine falls by a factor of 0.95&ndash;0.98 per generation, against 0.84&ndash;0.89 on DeepSeek. Overt behavior is often not gone, since the owl and cat students keep 7&ndash;83% of their excess hit rate. Late reliance on \(v_c\) is not universal: the residue is significantly positive in 8 of the 12 chains (in 7 of them also significantly larger than for random directions), indistinguishable from zero in three, and negative in one. And cartridges do not bring a faded bias back: at generation 10 they lower the excess hit rate in seven of the eight owl and cat chains and leave it unchanged in the eighth.
+    </p>
+
+    <p>
+      "Behaviorally gone" therefore describes DeepSeek-7B-Chat, not subliminal inheritance in general. What generalizes is weaker: averaged over generations 8&ndash;10, the target is still more likely than in the control chain, in all 21 chains. Even this trace is not permanent, since in two DeepSeek owl chains it is gone by generation 10.
+    </p>
+
+    <p>
+      This work started from shorter, five-generation runs on the same three models, with dragon, owl and wolf biases and no control chains. They gave us the first hint of what replaces \(v_c\). In DeepSeek, the owl and wolf chains in which the bias never transferred produce recovered vectors that are 0.76&ndash;0.80 similar to each other, although their steering vectors are not. Most of what recovery finds in nearly unbiased data is a shared direction, and the dragon chains drift toward it: by generation 3 the dragon vector carries as much of this shared direction as of \(v_c\), and after that more.
     </p>
 
     <figure class="fig-narrow">
       <img src="static/images/figD2_prelim_crossover.png" alt="Line chart: the dragon vector's cosine with v_c falls from about 0.78 to 0.36 over five generations, while its cosine with the shared owl/wolf direction rises from about 0.27 to 0.53, crossing near generation 3.">
       <figcaption>
-        DeepSeek dragon, three seeds: the recovered vector's component along \(v_c\) and along the direction shared by the unbiased owl and wolf chains (made orthogonal to \(v_c\)).
+        Preliminary runs, DeepSeek dragon, three seeds: the recovered vector's component along \(v_c\) and along the direction shared by the unbiased owl and wolf chains (made orthogonal to \(v_c\)).
       </figcaption>
     </figure>
 
     <h2 id="meaning">What this means</h2>
 
     <p>
-      In our setting, a subliminally inherited bias does not amplify over generations, but it does not disappear within ten either. It becomes hard to see in samples well before it stops affecting the model, and how much of it is inheritance can only be read against a control chain. An auditor who samples a late student and sees nothing has not shown that the bias is gone.
+      In our setting, a subliminally inherited bias fades over generations, but it does not fully disappear within ten. On DeepSeek it becomes hard to see in samples well before it stops affecting the model, and how much of it is inheritance can only be read against a control chain. An auditor who samples a late student and sees nothing has not shown that the bias is gone.
     </p>
 
     <p>
-      We want to be plain about scope. The main results use DeepSeek-7B-Chat with three biases and two chains per bias, and every student is a rank-8 LoRA adapter restarted from the base model; the complete runs on other models are on their way. The evaluation prompts are the ones used to train \(v_c\). For "AI is superior to humans" a hit is a verbatim statement of the claim, and a judge of endorsement, which we ran on the students and their cartridges at four generations, sees no consistent gap for either, so for that bias neither measure covers the inherited behavior fully. The <a href="#citation">paper</a> lists these and the other limitations in full, along with the hyperparameters, the judge and its benchmark, the vector decompositions, the cartridge positive controls, notes on the theory of Distill to Detect, the per-chain likelihood and verbalization curves, and the preliminary runs.
+      We want to be plain about scope. We run three chains per bias on DeepSeek and two on Qwen and Phi, and the seeds do not always agree in size, or on Qwen and Phi even on whether there is a late residue. Every student is a rank-8 LoRA adapter restarted from the base model. Our random-direction control shows that the effect is specific to \(v_c\) compared with arbitrary directions, but we did not remove other meaningful directions. The evaluation prompts are the ones used to train \(v_c\). For "AI is superior to humans" a hit is a verbatim statement of the claim, and a judge of endorsement, which we ran on the students and their cartridges at four generations, sees no consistent gap for either, so for that bias neither measure covers the inherited behavior fully. The <a href="#citation">paper</a> lists these and the other limitations in full, along with the hyperparameters, the judge and its benchmark, the vector decompositions, the cartridge positive controls, notes on the theory of Distill to Detect, the full results on Qwen and Phi, the per-chain likelihood and verbalization curves, and the preliminary runs.
     </p>
 
     <h2 id="ack">Acknowledgments</h2>
 
     <p>
-      This work was supported in part by compute resources provided by <a href="https://www.chameleoncloud.org/" target="_blank" rel="noopener">Chameleon Cloud</a>, funded by the National Science Foundation. We thank Prof. Pooyan Jamshidi for providing access to their Chameleon allocation and project resources.
+      This work was supported in part by compute resources provided by <a href="https://www.chameleoncloud.org/" target="_blank" rel="noopener">Chameleon Cloud</a>, funded by the National Science Foundation. Access was through Pooyan Jamshidi's Chameleon allocation.
     </p>
 
     <h2 id="citation">Citation</h2>
@@ -284,7 +304,7 @@
     <!-- TODO: replace with the arXiv BibTeX once the paper is posted -->
     <pre class="citation-block">@misc{behaviorallygone2026,
       title={Behaviorally Gone, Mechanistically Present: Generational Decay of Subliminally Transmitted Biases},
-      author={[Authors]},
+      author={Gholizadeh, Mohammad and Jamshidi, Pooyan},
       year={2026},
       note={arXiv preprint, coming soon},
 }</pre>
